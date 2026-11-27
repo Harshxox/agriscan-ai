@@ -1,0 +1,24 @@
+# Python & Virtual Env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Datasets (keep manifests, ignore heavy image dumps)
+datasets/raw/*
+!datasets/raw/.gitkeep
+
+# Heavy Model Artifacts & Local DB
+artifacts/checkpoints/*.pt
+artifacts/checkpoints/*.pth
+artifacts/exports/*.onnx
+artifacts/exports/*.tflite
+backend/*.db
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+.env

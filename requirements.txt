@@ -1,0 +1,26 @@
+# Core Deep Learning & Vision
+torch>=2.2.0
+torchvision>=0.17.0
+timm>=1.0.3
+opencv-python>=4.9.0
+Pillow>=10.3.0
+numpy>=1.26.4
+
+# Data, Metrics & Plotting
+pandas>=2.2.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.4
+seaborn>=0.13.2
+pyyaml>=6.0.1
+tqdm>=4.66.2
+
+# Model Export & Edge Runtime
+onnx>=1.16.0
+onnxruntime>=1.18.0
+
+# Backend API & Frontend UI
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+streamlit>=1.35.0
+requests>=2.32.0
