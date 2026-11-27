@@ -2,7 +2,7 @@ import argparse
 import json
 from pathlib import Path
 from typing import Any, Dict
-
+import os
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
@@ -47,29 +47,41 @@ def normalize_class_name(folder_name: str) -> str:
 
 
 def collect_image_records(raw_dir: Path) -> pd.DataFrame:
-    """Scan raw_dir recursively and build a table of images using parent folder as class."""
+    """Scan raw_dir recursively (following symlinks) using parent folder as class."""
     if not raw_dir.exists():
         raise FileNotFoundError(f"Raw dataset directory not found: {raw_dir}")
 
     records = []
-    for path in sorted(raw_dir.rglob("*")):
-        if not path.is_file() or path.suffix.lower() not in IMAGE_EXTENSIONS:
-            continue
-        if path.parent == raw_dir:
+    for root, _dirs, files in os.walk(raw_dir, followlinks=True):
+        root_path = Path(root)
+        if root_path == raw_dir:
             continue
 
-        rel_path = path.relative_to(raw_dir)
-        raw_class = path.parent.name
-        class_name = normalize_class_name(raw_class)
-        source = rel_path.parts[0] if len(rel_path.parts) > 2 else "default"
+        for fname in sorted(files):
+            path = root_path / fname
+            if path.suffix.lower() not in IMAGE_EXTENSIONS:
+                continue
 
-        records.append(
-            {
-                "rel_path": rel_path.as_posix(),
-                "class_name": class_name,
-                "source": source,
-            }
+            rel_path = path.relative_to(raw_dir)
+            raw_class = path.parent.name
+            class_name = normalize_class_name(raw_class)
+            source = rel_path.parts[0] if len(rel_path.parts) > 2 else "default"
+
+            records.append(
+                {
+                    "rel_path": rel_path.as_posix(),
+                    "class_name": class_name,
+                    "source": source,
+                }
+            )
+
+    if not records:
+        raise ValueError(
+            f"No image files found under {raw_dir}. "
+            "Place class folders inside datasets/raw/ (e.g., datasets/raw/PlantVillage/<class>/*.jpg)."
         )
+
+    return pd.DataFrame(records)
 
     if not records:
         raise ValueError(
