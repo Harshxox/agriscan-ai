@@ -1,0 +1,11 @@
+{
+  "model_name": "custom",
+  "test_samples": 8146,
+  "macro_f1": 0.8603,
+  "macro_recall": 0.894,
+  "accuracy": 0.8863,
+  "total_params": 399142,
+  "model_size_mb": 1.54,
+  "cpu_latency_ms": 41.21,
+  "confusion_matrix_path": "/kaggle/working/agriscan-ai/artifacts/reports/custom_confusion_matrix.png"
+}

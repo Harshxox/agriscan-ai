@@ -1,0 +1,11 @@
+{
+  "model_name": "efficientnet",
+  "test_samples": 8146,
+  "macro_f1": 0.9898,
+  "macro_recall": 0.9911,
+  "accuracy": 0.9925,
+  "total_params": 5907382,
+  "model_size_mb": 22.92,
+  "cpu_latency_ms": 38.59,
+  "confusion_matrix_path": "/kaggle/working/agriscan-ai/artifacts/reports/efficientnet_confusion_matrix.png"
+}

@@ -1,0 +1,11 @@
+{
+  "model_name": "mobilenet",
+  "test_samples": 8146,
+  "macro_f1": 0.9908,
+  "macro_recall": 0.9922,
+  "accuracy": 0.9926,
+  "total_params": 4250710,
+  "model_size_mb": 16.42,
+  "cpu_latency_ms": 23.57,
+  "confusion_matrix_path": "/kaggle/working/agriscan-ai/artifacts/reports/mobilenet_confusion_matrix.png"
+}

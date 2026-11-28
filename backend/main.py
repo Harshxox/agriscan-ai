@@ -105,7 +105,7 @@ class AgriScanInferenceService:
                 return p
 
         ckpt_dir = PROJECT_ROOT / self.cfg["artifacts"]["checkpoints_dir"]
-        for candidate in ("efficientnet_best.pt", "mobilenet_best.pt", "custom_best.pt"):
+        for candidate in ("mobilenet_best.pt", "efficientnet_best.pt", "custom_best.pt"):
             p = ckpt_dir / candidate
             if p.exists():
                 return p

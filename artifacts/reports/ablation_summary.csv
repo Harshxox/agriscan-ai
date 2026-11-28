@@ -1,0 +1,4 @@
+Model,Macro_F1,Macro_Recall,Accuracy,Params,Size_MB,CPU_Latency_ms
+mobilenet,0.9908,0.9922,0.9926,4250710,16.42,23.57
+efficientnet,0.9898,0.9911,0.9925,5907382,22.92,38.59
+custom,0.8603,0.894,0.8863,399142,1.54,41.21
