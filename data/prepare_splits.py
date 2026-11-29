@@ -1,3 +1,5 @@
+"""Scan the raw image folders and create balanced 70/15/15 CSV data splits."""
+
 import argparse
 import json
 from pathlib import Path

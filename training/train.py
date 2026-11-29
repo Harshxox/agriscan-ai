@@ -1,3 +1,5 @@
+"""Train the custom CNN or two transfer-learning models and save the best checkpoints."""
+
 import argparse
 import json
 from pathlib import Path

@@ -1,3 +1,5 @@
+"""Common settings helpers for paths, YAML loading, reproducible seeds, and CPU/GPU selection."""
+
 from pathlib import Path
 import random
 from typing import Any, Dict

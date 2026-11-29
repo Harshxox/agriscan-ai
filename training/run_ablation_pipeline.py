@@ -1,3 +1,5 @@
+"""Run the complete workflow: split data, train models, evaluate, compare, and export."""
+
 import argparse
 from pathlib import Path
 from typing import List

@@ -1,3 +1,5 @@
+"""Streamlit web page for uploading leaf photos and showing diagnosis, heatmaps, and remedies."""
+
 import base64
 from io import BytesIO
 from typing import Any, Dict, Optional

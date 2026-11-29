@@ -1,3 +1,5 @@
+"""Grad-CAM explainability: find important image areas and create heatmap overlays."""
+
 import base64
 from dataclasses import dataclass
 from typing import Optional

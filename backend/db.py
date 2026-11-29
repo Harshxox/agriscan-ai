@@ -1,3 +1,5 @@
+"""SQLite database containing the 38 disease classes and their field treatment information."""
+
 from pathlib import Path
 import sqlite3
 from typing import Any, Dict, List, Optional, Tuple

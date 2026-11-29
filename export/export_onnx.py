@@ -1,3 +1,5 @@
+"""Convert PyTorch checkpoints to ONNX and optionally reduce them with static INT8 quantization."""
+
 import argparse
 import inspect
 import json

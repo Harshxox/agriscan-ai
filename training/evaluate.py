@@ -1,3 +1,5 @@
+"""Test trained models and create accuracy, recall, F1, latency, and confusion-matrix reports."""
+
 import argparse
 import json
 from pathlib import Path

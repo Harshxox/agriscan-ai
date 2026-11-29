@@ -1,3 +1,5 @@
+"""Transfer-learning models for the MobileNetV3 edge track and EfficientNetV2 cloud track."""
+
 from typing import Any, Dict, List, Optional, Tuple
 
 import timm

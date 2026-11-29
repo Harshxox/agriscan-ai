@@ -1,0 +1,1 @@
+"""Configuration package for project paths and shared settings helpers."""

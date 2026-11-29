@@ -1,3 +1,5 @@
+"""Safety checks that reject poor photos and uncertain out-of-distribution predictions."""
+
 from dataclasses import dataclass, field
 from typing import Any, Dict
 

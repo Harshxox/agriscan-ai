@@ -1,7 +1,9 @@
+ # Project identity and random seed make repeated experiments reproducible.
 project:
   name: "AgriScan AI"
   seed: 42
 
+# Dataset paths, image size, normalization values, and train/validation/test ratios.
 data:
   raw_dir: "datasets/raw"
   splits_dir: "datasets/splits"
@@ -20,6 +22,7 @@ data:
     val: 0.15
     test: 0.15
 
+# Model architectures: one simple CNN and two pretrained transfer-learning backbones.
 models:
   custom_cnn:
     filters: [32, 64, 128, 256]
@@ -32,6 +35,7 @@ models:
     backbone: "efficientnet_v2_b0"
     pretrained: true
 
+# Training settings: batch size, loss, optimizer, learning schedules, and early stopping.
 training:
   batch_size: 32
   num_workers: 2
@@ -48,6 +52,7 @@ training:
   transfer_stage2_lr: 0.0001
   transfer_unfreeze_fraction: 0.25
 
+# Explainability and OOD safety thresholds.
 xai:
   blur_laplacian_threshold: 60.0
   min_green_ratio: 0.08
@@ -55,11 +60,13 @@ xai:
   ood_max_entropy: 1.50
   heatmap_alpha: 0.45
 
+# Output folders for trained checkpoints, exported models, and evaluation reports.
 artifacts:
   checkpoints_dir: "artifacts/checkpoints"
   exports_dir: "artifacts/exports"
   reports_dir: "artifacts/reports"
 
+# FastAPI network settings and SQLite remedy database location.
 serving:
   api_host: "127.0.0.1"
   api_port: 8000

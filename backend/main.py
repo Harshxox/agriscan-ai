@@ -1,3 +1,5 @@
+"""FastAPI server that connects image uploads to prediction, XAI, OOD, and remedy services."""
+
 import os
 from pathlib import Path
 import time

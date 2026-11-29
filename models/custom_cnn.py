@@ -1,3 +1,5 @@
+"""Custom CNN model used as the simple baseline in AgriScan AI."""
+
 from typing import Sequence, Tuple
 
 import torch

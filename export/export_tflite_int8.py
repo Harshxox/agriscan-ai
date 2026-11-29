@@ -1,3 +1,5 @@
+"""Convert ONNX models to small full-INT8 TensorFlow Lite models for mobile or edge devices."""
+
 import argparse
 import importlib
 from pathlib import Path

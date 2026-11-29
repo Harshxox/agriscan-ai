@@ -1,0 +1,1 @@
+"""Backend package for the FastAPI server and SQLite remedy database."""
